@@ -1,0 +1,455 @@
+{
+  "version": "v2",
+  "meta": {
+    "title": "Delta-related sequences: mutations only",
+    "updated": "2026-12-13",
+    "display_defaults": {
+      "layout": "rect",
+      "distance_measure": "div",
+      "branch_label": "aa"
+    },
+    "genome_annotations": {
+      "nuc": {
+        "end": 29903,
+        "start": 1,
+        "strand": "+",
+        "type": "##sequence-region pragma",
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff"
+      },
+      "E": {
+        "end": 26472,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26245,
+        "strand": "+",
+        "type": "gene"
+      },
+      "M": {
+        "end": 27191,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26523,
+        "strand": "+",
+        "type": "gene"
+      },
+      "N": {
+        "end": 29533,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28274,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1a": {
+        "end": 13483,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 266,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1ab": {
+        "end": 21555,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 13468,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3a": {
+        "end": 26220,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25393,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3c": {
+        "end": 25582,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25457,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF6": {
+        "end": 27387,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27202,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7a": {
+        "end": 27759,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27394,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7b": {
+        "end": 27887,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27756,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF8": {
+        "end": 28259,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27894,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF9b": {
+        "end": 28577,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28284,
+        "strand": "+",
+        "type": "gene"
+      },
+      "S": {
+        "end": 25384,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 21563,
+        "strand": "+",
+        "type": "gene"
+      }
+    },
+    "colorings": [
+      {
+        "key": "gt",
+        "title": "Genotype",
+        "type": "categorical"
+      }
+    ],
+    "filters": [],
+    "panels": [
+      "tree",
+      "entropy"
+    ]
+  },
+  "tree": {
+    "name": "NODE_0000000",
+    "node_attrs": {
+      "div": 0
+    },
+    "branch_attrs": {
+      "mutations": {}
+    },
+    "children": [
+      {
+        "name": "B",
+        "node_attrs": {
+          "div": 0.0
+        },
+        "branch_attrs": {
+          "mutations": {}
+        }
+      },
+      {
+        "name": "NODE_0000001",
+        "node_attrs": {
+          "div": 1e-06
+        },
+        "branch_attrs": {
+          "mutations": {}
+        },
+        "children": [
+          {
+            "name": "A",
+            "node_attrs": {
+              "div": 0.00010134
+            },
+            "branch_attrs": {
+              "mutations": {
+                "nuc": [
+                  "A1T",
+                  "C8782T",
+                  "T28144C"
+                ],
+                "ORF8": [
+                  "L84S"
+                ]
+              },
+              "labels": {
+                "aa": "ORF8: L84S"
+              }
+            }
+          },
+          {
+            "name": "NODE_0000002",
+            "node_attrs": {
+              "div": 0.00013479
+            },
+            "branch_attrs": {
+              "mutations": {
+                "nuc": [
+                  "C241T",
+                  "C3037T",
+                  "C14408T",
+                  "A23403G"
+                ],
+                "ORF1ab": [
+                  "P314L"
+                ],
+                "S": [
+                  "D614G"
+                ]
+              },
+              "labels": {
+                "aa": "ORF1ab: P314L; S: D614G"
+              }
+            },
+            "children": [
+              {
+                "name": "B.1",
+                "node_attrs": {
+                  "div": 0.00013579
+                },
+                "branch_attrs": {
+                  "mutations": {}
+                }
+              },
+              {
+                "name": "NODE_0000003",
+                "node_attrs": {
+                  "div": 0.00013579
+                },
+                "branch_attrs": {
+                  "mutations": {}
+                },
+                "children": [
+                  {
+                    "name": "B.1.1",
+                    "node_attrs": {
+                      "div": 0.00023613
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "G28881A",
+                          "G28882A",
+                          "G28883C"
+                        ],
+                        "N": [
+                          "R203K",
+                          "G204R"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "N: R203K, G204R"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_0000004",
+                    "node_attrs": {
+                      "div": 0.00039956
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "G210T",
+                          "C21618G",
+                          "T22917G",
+                          "C23604G",
+                          "T27638C",
+                          "A28271-",
+                          "G28881T",
+                          "G29402T",
+                          "G29742T"
+                        ],
+                        "N": [
+                          "R203M",
+                          "D377Y"
+                        ],
+                        "ORF7a": [
+                          "V82A"
+                        ],
+                        "S": [
+                          "T19R",
+                          "L452R",
+                          "P681R"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "N: R203M, D377Y; ORF7a: V82A; S: T19R, L452R, P681R"
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "B.1.617.3|B.1.617.3",
+                        "node_attrs": {
+                          "div": 0.00073826
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C835T",
+                              "C7296T",
+                              "C8208T",
+                              "G10634T",
+                              "C11322T",
+                              "C16293T",
+                              "G23012C",
+                              "T27384C",
+                              "C27970T",
+                              "C28472T"
+                            ],
+                            "N": [
+                              "P67S"
+                            ],
+                            "ORF1a": [
+                              "A2344V",
+                              "T2648I",
+                              "A3457S",
+                              "A3686V"
+                            ],
+                            "ORF8": [
+                              "T26I"
+                            ],
+                            "S": [
+                              "E484Q"
+                            ]
+                          },
+                          "labels": {
+                            "aa": "N: P67S; ORF1a: A2344V, T2648I, A3457S, A3686V; ORF8: T26I; S: E484Q"
+                          }
+                        }
+                      },
+                      {
+                        "name": "NODE_0000005",
+                        "node_attrs": {
+                          "div": 0.00049154
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "G21987A",
+                              "C25469T"
+                            ],
+                            "ORF3a": [
+                              "S26L"
+                            ],
+                            "ORF3c": [
+                              "Q5*"
+                            ],
+                            "S": [
+                              "G142D"
+                            ]
+                          },
+                          "labels": {
+                            "aa": "ORF3a: S26L; ORF3c: Q5*; S: G142D"
+                          }
+                        },
+                        "children": [
+                          {
+                            "name": "B.1.617.1|B.1.617.1",
+                            "node_attrs": {
+                              "div": 0.00083037
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "C3457T",
+                                  "C4965T",
+                                  "A11201G",
+                                  "G17523T",
+                                  "A20396G",
+                                  "G21618C",
+                                  "T21895C",
+                                  "G22022A",
+                                  "G23012C",
+                                  "C26681T",
+                                  "T26767G"
+                                ],
+                                "M": [
+                                  "I82S"
+                                ],
+                                "ORF1a": [
+                                  "T1567I",
+                                  "T3646A"
+                                ],
+                                "ORF1ab": [
+                                  "M1352I",
+                                  "K2310R"
+                                ],
+                                "S": [
+                                  "R19T",
+                                  "E154K",
+                                  "E484Q"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "M: I82S; ORF1a: T1567I, T3646A; ORF1ab: M1352I, K2310R; S: R19T, E154K, E484Q"
+                              }
+                            }
+                          },
+                          {
+                            "name": "B.1.617.2|B.1.617.2",
+                            "node_attrs": {
+                              "div": 0.00073054
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "G15451A",
+                                  "C16466T",
+                                  "A22029-",
+                                  "G22030-",
+                                  "T22031-",
+                                  "T22032-",
+                                  "C22033-",
+                                  "A22034-",
+                                  "C22995A",
+                                  "G24410A",
+                                  "T26767C",
+                                  "C27752T",
+                                  "G28248-",
+                                  "A28249-",
+                                  "T28250-",
+                                  "T28251-",
+                                  "T28252-",
+                                  "C28253-",
+                                  "A28461G"
+                                ],
+                                "M": [
+                                  "I82T"
+                                ],
+                                "N": [
+                                  "D63G"
+                                ],
+                                "ORF1ab": [
+                                  "G662S",
+                                  "P1000L"
+                                ],
+                                "ORF7a": [
+                                  "T120I"
+                                ],
+                                "ORF8": [
+                                  "D119-",
+                                  "F120-"
+                                ],
+                                "ORF9b": [
+                                  "T60A"
+                                ],
+                                "S": [
+                                  "E156X",
+                                  "F157-",
+                                  "R158X",
+                                  "T478K",
+                                  "D950N",
+                                  "*1274X"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "M: I82T; N: D63G; ORF1ab: G662S, P1000L; ORF7a: T120I; ORF8: D119-, F120-; ORF9b: T60A; S: E156X, F157-, R158X, T478K, D950N, *1274X"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
